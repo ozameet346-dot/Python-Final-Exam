@@ -140,3 +140,7 @@ Python Programming Student
 
 ## 📄 License
 This project is created for educational and practical examination purposes.
+
+**#Screenshots Of Code** 
+<img width="1468" height="865" alt="image" src="https://github.com/user-attachments/assets/6a85d781-dea3-41a7-a00d-75b75539c58b" />
+<img width="1448" height="761" alt="image" src="https://github.com/user-attachments/assets/f0af1e00-4b4a-415b-889e-97a6add6c0d5" />
